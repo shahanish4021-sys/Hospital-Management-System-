@@ -1,0 +1,20 @@
+IMPORTANT: Download Gson Library
+==================================
+
+This project requires Google Gson for JSON serialization.
+
+Download link:
+https://repo1.maven.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar
+
+Instructions:
+1. Download gson-2.10.1.jar from the link above
+2. Place it in the lib/ folder of this project
+3. Add it to your classpath when compiling and running
+
+Compilation (with Gson):
+javac -cp lib/gson-2.10.1.jar -d out src/com/hospital/**/*.java
+
+Run:
+java -cp out:lib/gson-2.10.1.jar com.hospital.HospitalApp
+
+(On Windows, use semicolon instead of colon: out;lib/gson-2.10.1.jar)
